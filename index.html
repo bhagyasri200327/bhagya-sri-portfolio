@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Bhagya Sri - Portfolio</title>
+
+  <link rel="stylesheet" href="./style.css">
+
+  <script src="./script.js"></script>
+</head>
+
+<body>
+
+  <!-- Navigation Bar -->
+  <nav>
+    <div id="home">
+      <div class="profile_name">
+        Bhagya Sri
+
+        <div class="contact_info">
+          <img src="html_finalprojimages/envelope.png" alt="Email icon">
+          learner@example.com
+        </div>
+      </div>
+
+      <div style="clear:both;"></div>
+
+      <div class="topdiv">
+        <a class="topmenu" href="#about-me">About Me</a>
+        <a class="topmenu" href="#skills">Skills</a>
+        <a class="topmenu" href="#projects">Projects</a>
+        <a class="topmenu" href="#recommendations">Recommendations</a>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- About Me -->
+  <section id="about-me" class="container">
+
+    <div>
+      <img
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRf7JaPsuBTclnuYCUGYWOdpFO5yX8lOOpI8Ad9ahDsKw&s=10"
+        class="profile_image"
+        alt="Profile image"
+      />
+    </div>
+
+    <div>
+      <h1>
+        Hi, I'm Bhagya Sri!
+        <img src="html_finalprojimages/waving-hand.png" width="60px" alt="Waving hand">
+      </h1>
+
+      <p>
+        I am a motivated MCA student with a strong interest in software
+        and web development. I have knowledge of Java, Python, HTML, CSS,
+        JavaScript and databases. I enjoy learning new technologies,
+        solving programming problems and developing practical applications.
+      </p>
+    </div>
+
+  </section>
+
+
+  <!-- Skills -->
+  <section id="skills">
+
+    <h2>Skills</h2>
+
+    <div style="clear:both;"></div>
+
+    <div class="all_skills">
+
+      <!-- Skill 1 -->
+      <div class="skill">
+        <img src="html_finalprojimages/html5.png" alt="HTML">
+        <h6>HTML</h6>
+        <p>Web Development</p>
+      </div>
+
+      <!-- Skill 2 -->
+      <div class="skill">
+        <img src="html_finalprojimages/js.jpeg" alt="JavaScript">
+        <h6>JavaScript</h6>
+        <p>Web Programming</p>
+      </div>
+
+      <!-- Skill 3 -->
+      <div class="skill">
+        <img src="html_finalprojimages/java.png" alt="Java">
+        <h6>Java</h6>
+        <p>Programming & OOP</p>
+      </div>
+
+      <!-- Skill 4 -->
+      <div class="skill">
+        <img src="html_finalprojimages/node.png" alt="Node.js">
+        <h6>Node.js</h6>
+        <p>Backend Development</p>
+      </div>
+
+      <!-- Skill 5 -->
+      <div class="skill">
+        <img src="html_finalprojimages/react.png" alt="React">
+        <h6>React</h6>
+        <p>Frontend Development</p>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- Projects -->
+  <section class="projects" id="projects">
+
+    <h2>Projects</h2>
+
+    <div style="clear:both;"></div>
+
+    <div id="projects-container" class="projects-container">
+
+      <!-- Project 1 -->
+      <div class="project-card">
+        <h3>Food Donation System</h3>
+        <ul>
+          <li>
+            Developed a Java-based application to connect food donors
+            with people and organizations in need and support efficient
+            food donation management.
+          </li>
+        </ul>
+      </div>
+
+      <hr>
+
+      <!-- Project 2 -->
+      <div class="project-card">
+        <h3>Drug Recommendation System</h3>
+        <ul>
+          <li>
+            Developed a Python-based machine learning application that
+            provides drug recommendations based on relevant input data
+            and user requirements.
+          </li>
+        </ul>
+      </div>
+
+      <hr>
+
+      <!-- Project 3 -->
+      <div class="project-card">
+        <h3>Responsive Photo Gallery</h3>
+        <ul>
+          <li>
+            Created a responsive photo gallery using HTML and CSS with
+            an organized layout that provides a user-friendly experience
+            across different screen sizes.
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <div style="clear:both;"></div>
+
+
+  <!-- Recommendations -->
+  <section id="recommendations">
+
+    <h2>Recommendations</h2>
+
+    <div style="clear:both;"></div>
+
+    <div class="all_recommendations" id="all_recommendations">
+
+      <!-- Recommendation 1 -->
+      <div class="recommendation">
+        <span>&#8220;</span>
+
+        Bhagya is a dedicated learner who consistently demonstrates
+        enthusiasm for new technologies. She approaches technical
+        challenges patiently and works hard to improve her programming
+        and problem-solving skills.
+
+        <span>&#8221;</span>
+      </div>
+
+
+      <!-- Recommendation 2 -->
+      <div class="recommendation">
+        <span>&#8220;</span>
+
+        Bhagya has a positive attitude toward learning and development.
+        Her willingness to explore new technologies and solve problems
+        makes her a motivated, dependable and collaborative team member.
+
+        <span>&#8221;</span>
+      </div>
+
+
+      <!-- Recommendation 3 -->
+      <div class="recommendation">
+        <span>&#8220;</span>
+
+        Bhagya demonstrates curiosity and dedication while learning
+        software development. She adapts well to new concepts and
+        continuously works on improving her technical knowledge and
+        practical development skills.
+
+        <span>&#8221;</span>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- Recommendation Form -->
+  <section id="contact">
+
+    <div class="flex_center">
+
+      <fieldset>
+
+        <legend class="introduction">
+          Leave a Recommendation
+        </legend>
+
+        <input
+          type="text"
+          placeholder="Name (Optional)"
+        >
+
+        <br/>
+
+        <textarea
+          id="new_recommendation"
+          cols="500"
+          rows="10"
+          placeholder="Message"
+        ></textarea>
+
+        <div class="flex_center">
+
+          <button
+            id="recommend_btn"
+            onclick="addRecommendation()"
+          >
+            Submit
+          </button>
+
+        </div>
+
+      </fieldset>
+
+    </div>
+
+  </section>
+
+
+  <!-- Home Icon -->
+  <div class="iconbutton">
+
+    <a href="#home">
+
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke-width="1.5"
+        stroke="white"
+        width="63px"
+      >
+        <path
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          d="M15 11.25l-3-3m0 0l-3 3m3-3v7.5M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
+        />
+      </svg>
+
+    </a>
+
+  </div>
+
+
+  <!-- Popup -->
+  <div class="popup" id="popup">
+
+    <img
+      src="html_finalprojimages/checkmark--outline.svg"
+      alt="Success"
+    />
+
+    <h3>
+      Thank you! Your recommendation has been submitted successfully.
+    </h3>
+
+    <button onclick="showPopup(false)">
+      Ok
+    </button>
+
+  </div>
+
+</body>
+
+</html>
